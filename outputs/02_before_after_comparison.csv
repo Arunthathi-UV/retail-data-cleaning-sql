@@ -1,0 +1,3 @@
+dataset_stage,total_rows,total_revenue,distinct_customers,distinct_invoices
+Raw Data (excl. header row),541910,9747765.93,4372,25900
+Cleaned Data (retail_cleaned),391150,8737227.64,4334,18402

@@ -1,0 +1,3 @@
+customer_type,customer_count,customer_pct,total_revenue,revenue_pct
+One-Time Customer,1505,34.73,626605.9,7.17
+Repeat Customer (2+ Orders),2829,65.27,8110621.74,92.83
